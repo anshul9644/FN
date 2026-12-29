@@ -49,7 +49,7 @@ const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 const page=j=>`<!doctype html><html lang="en"><meta charset="utf-8"><title>${j.role} – FreshNet Farms</title><style>${css}</style>
 <section class="page"><div class="hero" style="background-image:url(${C}/img/${j.photo});background-position:${j.pos}"><img class="logo" src="${C}/img/logo-light.png"><div class="pill">Internship</div><div class="ht"><h1>${j.headline}</h1><p>${j.role}</p></div></div>
 <div class="body"><p class="lead">${j.lead}</p>
-<div class="facts"><div><div class="n">5,000+</div><span>farmer connections</span></div><div><div class="n">10+</div><span>countries served</span></div><div><div class="n">8</div><span>certifications and<br>registrations</span></div><div><div class="n">2</div><span>pack houses</span></div></div>
+<div class="facts"><div><div class="n">5,000+</div><span>farmers and families</span></div><div><div class="n">10+</div><span>countries served</span></div><div><div class="n">8</div><span>certifications and<br>registrations</span></div><div><div class="n">2</div><span>APEDA-accredited<br>pack houses</span></div></div>
 <div><h2>Where we plan to go, and what you will prepare</h2><div class="road">${j.road.map(r=>`<div><b>${r[0]}</b>${r[1]}<i>${r[2]}</i></div>`).join('')}</div></div></div>
 <div class="foot"><strong>Apply: freshnetfarms@gmail.com</strong><span>www.freshnet.in &nbsp;·&nbsp; +91 98851 01870</span></div></section>
 <section class="page p2"><div class="top"><img src="${C}/img/logo.png"><span>${j.role}</span></div><div class="body">

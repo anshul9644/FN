@@ -8,13 +8,13 @@ Fill in duration, stipend and start date before posting.
 
 FreshNet Farms is hiring a *B2B Marketing and Research Intern*.
 
-We buy coconuts directly from farmers and export to 10+ countries. Next we plan to enter new markets and launch new coconut products.
+We buy coconuts directly from farmers and export to 10+ countries. Next we plan to enter new markets, launch coconut water powder and build our own plants. Everything we sell is B2B.
 
 *You will:*
-• Research export markets, starting with the Gulf and Europe
-• Find importers and reach out to them by email and LinkedIn
+• Research export markets: the Gulf, Europe, the US and China
+• Find importers and food brands, and reach out by email and LinkedIn
 • Help us prepare for trade fairs such as Gulfood, SIAL and Anuga
-• Study new products such as coconut water powder and cocopeat
+• Study the market for coconut water powder, cocopeat and grow bags
 
 *Who can apply:* students or recent graduates in MBA, BBA, agribusiness, agriculture, commerce or international business
 
@@ -30,13 +30,13 @@ We buy coconuts directly from farmers and export to 10+ countries. Next we plan 
 
 FreshNet Farms is hiring a *Supply Chain and Analytics Intern*.
 
-We work with 5,000+ farmer connections and export to 10+ countries. As we grow, our supply chain needs better data.
+We source from 5,000+ farmers and families and export to 10+ countries. As we grow, our supply chain needs better data.
 
 *You will:*
 • Map farmers and suppliers by location, season and quality
 • Build dashboards for purchases, stock, grading and dispatch
 • Study the full cost from farm to port
-• Help test QR traceability and plan for our by-product plant
+• Help test QR traceability and plan for our by-product plant in Pollachi
 
 *Who can apply:* students or recent graduates in supply chain, operations, engineering, agribusiness, statistics or data analytics
 
